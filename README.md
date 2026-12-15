@@ -1,9 +1,18 @@
+<img width="1299" height="492" alt="MovieHomepage" src="https://github.com/user-attachments/assets/248dbf33-215f-4d83-98fa-e02893b24dc7" />
 [GitHub README.md](https://github.com/user-attachments/files/36388475/GitHub.README.md)
 # AI-Powered Auto Censor Screening & Kids-Safe Platform
 
 An automated multimodal content screening and age-certification pipeline that analyzes movies/videos across **speech, dialogue, and visual frames** to flag profanity, toxicity, violence, and sensitive objects, generate censor cut lists and certification reports, and provide a **Kids-Safe Streamlit playback experience**.
 
 ---
+<img width="1348" height="613" alt="movie5" src="https://github.com/user-attachments/assets/e22d8a36-ea71-4eea-8863-ed35578da322" />
+<img width="1366" height="589" alt="movie6" src="https://github.com/user-attachments/assets/23da0f18-5fc1-4d96-9a1d-1c58ee047b64" />
+<img width="1366" height="463" alt="Screenshot (182)" src="https://github.com/user-attachments/assets/075926d2-248a-48d4-a441-f45d0a6f2c59" />
+<img width="1270" height="596" alt="Screenshot (181)" src="https://github.com/user-attachments/assets/80e9a759-4da2-4951-aca9-9cb527de0023" />
+
+
+
+
 
 ## Key Features
 
