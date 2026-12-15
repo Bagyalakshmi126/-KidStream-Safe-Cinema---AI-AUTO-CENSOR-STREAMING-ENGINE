@@ -11,8 +11,10 @@ An automated multimodal content screening and age-certification pipeline that an
 <img width="1270" height="596" alt="Screenshot (181)" src="https://github.com/user-attachments/assets/80e9a759-4da2-4951-aca9-9cb527de0023" />
 
 
+## Demo video
 
 
+https://drive.google.com/file/d/15tGg5qEyXmTqBTVSMdP6EkZpJn61zRrR/view?usp=drive_link
 
 ## Key Features
 
