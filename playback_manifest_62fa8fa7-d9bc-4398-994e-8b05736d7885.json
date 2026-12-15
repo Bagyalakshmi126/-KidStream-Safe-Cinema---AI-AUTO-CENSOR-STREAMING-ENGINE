@@ -1,0 +1,176 @@
+[
+  {
+    "start": 9.801,
+    "end": 11.011,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 26.276,
+    "end": 27.069,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 27.069,
+    "end": 27.694,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 27.694,
+    "end": 30.572,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 36.954,
+    "end": 37.663,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 37.663,
+    "end": 39.081,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 39.081,
+    "end": 39.831,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 41.75,
+    "end": 42.542,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 44.044,
+    "end": 45.629,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 46.296,
+    "end": 51.635,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 51.635,
+    "end": 52.427,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 56.932,
+    "end": 58.267,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 58.267,
+    "end": 59.351,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 67.025,
+    "end": 67.734,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 92.467,
+    "end": 93.343,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 97.347,
+    "end": 99.516,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 101.81,
+    "end": 103.103,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 103.895,
+    "end": 106.94,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 109.026,
+    "end": 109.776,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 109.776,
+    "end": 112.029,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 112.029,
+    "end": 113.363,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 115.24,
+    "end": 117.159,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 119.786,
+    "end": 120.662,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 122.789,
+    "end": 126.501,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 127.377,
+    "end": 128.253,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 129.88,
+    "end": 131.882,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 131.882,
+    "end": 133.342,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 133.342,
+    "end": 138.513,
+    "action": "blur",
+    "category": "violence"
+  },
+  {
+    "start": 138.513,
+    "end": 146.48,
+    "action": "blur",
+    "category": "violence"
+  }
+]
